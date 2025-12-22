@@ -7,7 +7,7 @@
 
 This project implements a **complete end-to-end classical computer vision pipeline** for reconstructing a **sparse 3D point cloud** of a real-world object (a dog) using **multi-view monocular images**.
 
-Approximately **60 images** of the same object are captured from different viewpoints and processed using **feature-based geometric methods**. The project focuses on **multi-view geometry**, **camera motion estimation**, **triangulation**, and **bundle adjustment**, without employing any deep learning techniques.
+Approximately ** 72 images** of the same object are captured from different viewpoints and processed using **feature-based geometric methods**. The project focuses on **multi-view geometry**, **camera motion estimation**, **triangulation**, and **bundle adjustment**, without employing any deep learning techniques.
 
 The implementation is designed for **Google Colab**, making it **reproducible**, **portable**, and **academically rigorous**.
 
@@ -29,7 +29,7 @@ The implementation is designed for **Google Colab**, making it **reproducible**,
 - **Type:** Custom multi-view dataset  
 - **Object:** Dog  
 - **Number of Images:** 72 
-- **Image Format:** `.jpg`, `.png`  
+- **Image Format:** `.jpg` 
 - **Capture Setup:**  
   - Fixed object, moving camera  
   - Gradual viewpoint changes  
@@ -52,6 +52,7 @@ The dataset is loaded from **Google Drive**, allowing flexible path configuratio
 - **scikit-learn**
 - **Open3D**
 - **Google Colab**
+- **Meshlab**
 
 ---
 
